@@ -1,0 +1,5 @@
+/target
+/shots
+*.log
+*.tmp
+.DS_Store
